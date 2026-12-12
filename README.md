@@ -14,4 +14,9 @@
   ![HubSpot Academy Service Hub Software Certified](HubSpot_Service_Hub_Certified.png)
 
 - **Zendesk — Agent**
+
+  ![Zendesk Academy Agent badge](zendesk-agent.png)
+
 - **Freshservice — Fundamentals** · Aug 2026
+
+  ![Freshworks University Freshservice Fundamentals certificate](Freshservice_Fundamentals.png)
