@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Odafewoma Believe 👋
 
-<!--
-**odafewomabelieve/odafewomabelieve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Annotator & Clinical Data Specialist** | Registered Nurse (BNSc in view)
 
-Here are some ideas to get you started:
+- 🏥 Registered Nurse at the University of Benin Teaching Hospital (UBTH)
+- 📊 Data work: data annotation, clinical data management, Excel, REDCap
+- 🤝 Customer support certified: HubSpot Service Hub, Zendesk, Freshservice
+- 🌍 Open to remote data-annotation and support roles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📜 Certifications
+
+- **HubSpot Academy — Service Hub Software** · issued Jul 2026, valid through Aug 2027 · credential code `f3d69ea880364bb1a0c7d0a4f55c4652`
+- **Zendesk — Agent**
+- **Freshservice — Fundamentals** · Aug 2026
